@@ -693,6 +693,15 @@ app.post("/api/returnscomplete", async (req, res) => {
   }
 });
 
+// Get all completed returns
+app.get("/api/returnscomplete", async (req, res) => {
+  // Read the data from the returnscomplete.json file
+  const completedReturns = await readJsonFile(FILES.returnscomplete);
+
+  // Send the data as a JSON response
+  res.json(completedReturns);
+});
+
 // Initialize files and start server
 initializeFiles()
   .then(() => {
