@@ -1,0 +1,42 @@
+[
+  {
+    "saleId": "s-1753907871811",
+    "productId": "IT2025-1753904123846",
+    "productName": "asda",
+    "customerId": "customer-1753907871807-620",
+    "customerEmail": "",
+    "customerName": "pranto",
+    "customerMobile": "01979728818",
+    "customerAddress": "",
+    "quantity": 2,
+    "sellpricePerUnit": 200.02,
+    "totalPrice": 400.04,
+    "unit": "Pieces",
+    "currency": "BDT",
+    "dateOfSale": "2025-07-30",
+    "warrantyEndDate": "2025-07-30",
+    "timestamp": "2025-07-30T20:37:51.811Z",
+    "soldBy": "admin-1752640309387",
+    "soldByEmail": "a@gmail.com"
+  },
+  {
+    "saleId": "s-1753907871823",
+    "productId": "IT2025-1753906837499",
+    "productName": "dsadas",
+    "customerId": "customer-1753907871822-956",
+    "customerEmail": "",
+    "customerName": "pranto",
+    "customerMobile": "01979728818",
+    "customerAddress": "",
+    "quantity": 1,
+    "sellpricePerUnit": 500.02,
+    "totalPrice": 500.02,
+    "unit": "Pieces",
+    "currency": "BDT",
+    "dateOfSale": "2025-07-30",
+    "warrantyEndDate": "2025-07-30",
+    "timestamp": "2025-07-30T20:37:51.823Z",
+    "soldBy": "admin-1752640309387",
+    "soldByEmail": "a@gmail.com"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  
+  {
+    "id": "cust-001",
+    "mobile": "+8801712345678",
+    "email": "customer1@example.com",
+    "address": "123 Main Street, Dhaka, Bangladesh",
+    "name": "John Doe",
+    "registrationDate": "2025-07-16T00:00:00.000Z",
+    "totalPurchases": 0,
+    "lastPurchaseDate": null
+  }
+]

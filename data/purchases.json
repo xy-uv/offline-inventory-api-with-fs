@@ -1,0 +1,53 @@
+[
+  {
+    "productID": "IT2025-1754393601865",
+    "productName": "TP-Link Archer C6 AC1200",
+    "quantityAdded": 4,
+    "buypricePerUnit": 3300,
+    "sellpricePerUnit": 3500,
+    "totalCost": 13200,
+    "timestamp": "2025-08-06T08:41:00.917Z",
+    "adminId": "admin-1752640309387",
+    "supplier": "Startech",
+    "brand": "Tp-Link",
+    "category": "Router",
+    "image": "https://www.startech.com.bd/image/cache/catalog/router/tp-link/archer-c6-ac1200/archer-c6-ac1200-5-500x500.jpg",
+    "commonId": "ARCHER-C6",
+    "uniqueId": "ARCHERC6-1754393564541-144",
+    "id": "purchase-1754469660921"
+  },
+  {
+    "productID": "IT2025-1754579550139",
+    "productName": "jhgj",
+    "quantityAdded": 1,
+    "buypricePerUnit": 100,
+    "sellpricePerUnit": 1000,
+    "totalCost": 100,
+    "timestamp": "2025-08-07T15:12:55.911Z",
+    "adminId": "admin-1752640309387",
+    "supplier": "Startech",
+    "brand": "Asus",
+    "category": "Router",
+    "image": "",
+    "commonId": "ASDAS",
+    "uniqueId": "ASDAS-1754579530357-829",
+    "id": "purchase-1754579575920"
+  },
+  {
+    "productID": "IT2025-1754580123815",
+    "productName": "Tp-Link 200",
+    "quantityAdded": 5,
+    "buypricePerUnit": 999,
+    "sellpricePerUnit": 1111,
+    "totalCost": 4995,
+    "timestamp": "2025-08-07T15:22:46.015Z",
+    "adminId": "admin-1752640309387",
+    "supplier": "Pranto",
+    "brand": "Asus",
+    "category": "Router",
+    "image": "",
+    "commonId": "TP-LINK-200-TEST",
+    "uniqueId": "TP-LINK200-1754580080974-449",
+    "id": "purchase-1754580166025"
+  }
+]
